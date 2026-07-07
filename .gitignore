@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+.venv-1/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large media files
+Video And Image/
+*.mp4
+*.mov
+
+# Large model weights (optional - see note below)
+yolov8m.pt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
